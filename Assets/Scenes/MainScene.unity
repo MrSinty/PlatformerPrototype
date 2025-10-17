@@ -294,7 +294,7 @@ Canvas:
   m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 10
   m_TargetDisplay: 0
 --- !u!224 &245315794
 RectTransform:
@@ -369,6 +369,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 8307108814416048320, guid: 0bd3095522721ce49970f9ed166c236e, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -403,13 +407,13 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 1218954864}
   - {fileID: 1546276977}
   - {fileID: 1596249036}
   - {fileID: 1141935614}
   - {fileID: 1805030373}
   - {fileID: 430134747}
   - {fileID: 1723725128}
-  - {fileID: 1218954864}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!4 &430134747 stripped
@@ -900,6 +904,10 @@ PrefabInstance:
       propertyPath: m_Size.y
       value: 10
       objectReference: {fileID: 0}
+    - target: {fileID: 8307108814416048320, guid: 0bd3095522721ce49970f9ed166c236e, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8963921154447589043, guid: 0bd3095522721ce49970f9ed166c236e, type: 3}
       propertyPath: m_Size.x
       value: 1
@@ -956,7 +964,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
-  m_AnchoredPosition: {x: 0, y: -88}
+  m_AnchoredPosition: {x: 0, y: -104}
   m_SizeDelta: {x: 225, y: 60}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1134389723
@@ -1240,6 +1248,10 @@ PrefabInstance:
     - target: {fileID: 8307108814416048320, guid: 0bd3095522721ce49970f9ed166c236e, type: 3}
       propertyPath: m_Size.y
       value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 8307108814416048320, guid: 0bd3095522721ce49970f9ed166c236e, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8963921154447589043, guid: 0bd3095522721ce49970f9ed166c236e, type: 3}
       propertyPath: m_Size.x
@@ -1765,7 +1777,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_Sprite: {fileID: 21300000, guid: 259317a3fa77b4619b4356af5648368f, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -2036,6 +2048,10 @@ PrefabInstance:
     - target: {fileID: 8307108814416048320, guid: 0bd3095522721ce49970f9ed166c236e, type: 3}
       propertyPath: m_Size.y
       value: 0.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 8307108814416048320, guid: 0bd3095522721ce49970f9ed166c236e, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8963921154447589043, guid: 0bd3095522721ce49970f9ed166c236e, type: 3}
       propertyPath: m_Size.x
@@ -2392,6 +2408,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall
       objectReference: {fileID: 0}
+    - target: {fileID: 8307108814416048320, guid: 0bd3095522721ce49970f9ed166c236e, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2405,6 +2425,6 @@ SceneRoots:
   - {fileID: 619394802}
   - {fileID: 952965499}
   - {fileID: 331164707}
-  - {fileID: 245315794}
   - {fileID: 2111406356}
+  - {fileID: 245315794}
   - {fileID: 94142713}
